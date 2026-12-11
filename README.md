@@ -6,7 +6,7 @@ Use your maintained coding agent and provider directly when they already work to
 
 AnyModel is a free, open-source tool under the MIT license. It does not sell, resell or pool model access: there is no AnyModel account, balance or plan to buy. Other products also use the AnyModel name; this project lives at [anymodel.dev](https://anymodel.dev) and [github.com/anton-abyzov/anymodel](https://github.com/anton-abyzov/anymodel).
 
-[Website](https://anymodel.dev) · [2.0 migration](docs/migration-2.md) · [SpecWithCode boundary](docs/studio-boundary.md) · [License and legacy notices](NOTICE.md)
+[Website](https://anymodel.dev) · [2.0 migration](docs/migration-2.md) · [Persi boundary](docs/studio-boundary.md) · [License and legacy notices](NOTICE.md)
 
 ## Hosted endpoint retired
 
@@ -25,7 +25,7 @@ OpenRouter documents its Claude Code compatibility guarantee for Anthropic first
 
 SpecWeave owns portable specs, task claims and acceptance evidence. Persi owns native execution, approvals, workspaces and sessions. AnyModel belongs outside Persi's default native path. **API billing and native subscription capacity are separate.**
 
-[Persi, from the makers of SpecWeave](https://persi.dev/), is a free desktop app for Mac, Windows and Linux that runs Claude Code, Codex and other agents with your own sign-ins on machines you own. For OpenRouter or a local model server it uses OpenCode or Pi directly, so it needs no AnyModel proxy.
+[Persi, from the makers of SpecWeave](https://persi.dev/), is a free, open-source (MIT) desktop app for Mac, Windows and Linux that runs Claude Code, Codex and other agents with your own sign-ins on machines you own. For OpenRouter or a local model server it uses OpenCode or Pi directly, so it needs no AnyModel proxy.
 
 ## Check current hosted availability
 
