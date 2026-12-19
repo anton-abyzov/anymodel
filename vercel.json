@@ -1,13 +1,23 @@
 {
-  "outputDirectory": "site",
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "headers": [
+  "outputDirectory": "retired",
+  "routes": [
     {
-      "source": "/assets/og.png",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
-    }
+      "src": "/.*",
+      "transforms": [
+        { "type": "request.query", "op": "delete", "target": { "key": { "pre": "" } } }
+      ],
+      "continue": true
+    },
+    {
+      "src": "/.*",
+      "methods": ["GET", "HEAD"],
+      "status": 302,
+      "headers": {
+        "Location": "https://persi.dev/",
+        "Cache-Control": "no-store",
+        "Referrer-Policy": "no-referrer"
+      }
+    },
+    { "src": "/.*", "status": 410 }
   ]
 }

@@ -1,18 +1,18 @@
-# AnyModel
+# AnyModel (retired)
 
-**An optional API compatibility adapter for coding tools.**
+AnyModel retired on December 19, 2026. The adapter no longer receives updates. Existing npm releases and the source remain available for people who depend on them.
 
-Use your maintained coding agent and provider directly when they already work together. AnyModel is useful when a particular endpoint needs request, tool-schema or response adaptation. It does not make models equally capable, supply subscription access, or replace an agent's planning, permissions and session history.
+For new projects, connect your coding agent directly to your provider. [Persi](https://persi.dev/) lets you run coding agents with your own accounts, API keys or local models. It works independently of AnyModel.
 
-AnyModel is a free, open-source tool under the MIT license. It does not sell, resell or pool model access: there is no AnyModel account, balance or plan to buy. Other products also use the AnyModel name; this project lives at [anymodel.dev](https://anymodel.dev) and [github.com/anton-abyzov/anymodel](https://github.com/anton-abyzov/anymodel).
+The adapter remains free and open source under the MIT license. AnyModel does not sell, resell or pool model access. See the [legacy client notice](NOTICE.md) for third-party terms.
 
-[Website](https://anymodel.dev) · [2.0 migration](docs/migration-2.md) · [Persi boundary](docs/studio-boundary.md) · [License and legacy notices](NOTICE.md)
+[2.0 migration](docs/migration-2.md) · [Persi integration notes](docs/studio-boundary.md) · [License and legacy notices](NOTICE.md)
 
 ## Hosted endpoint retired
 
-The hosted endpoint `https://api.anymodel.dev` was retired on November 27, 2026 and now answers `410 Gone` to every request. In its last four weeks it served no successful model calls, and no npm release since 1.5.0 uses it. Nothing else changes: AnyModel runs on your machine with your own API key or a local model server, and the commands below work as before.
+The hosted endpoint `https://api.anymodel.dev` retired on November 27, 2026. It returns `410 Gone` on every path. The local adapter uses your own key or local model server. The instructions below document the last release.
 
-## Choose the simplest supported route
+## Historical usage
 
 | Your task | Recommended route |
 |---|---|
@@ -98,7 +98,7 @@ Existing explicit local provider commands and settings remain for existing users
 
 ## Evidence, not parity claims
 
-The [historical June 2026 benchmark](https://anymodel.dev/bench) used one local Qwen3-Coder 30B model, six small tasks and three repetitions per arm. Fixed AnyModel produced passing artifacts in **17/18 runs**; **16/18** also exited successfully without timing out. One artifact pass timed out. This is a bounded historical compatibility result, not frontier parity or a current hosted-model ranking. Raw results remain available with the report.
+The [historical June 2026 benchmark](https://github.com/anton-abyzov/anymodel/tree/main/site/bench) used one local Qwen3-Coder 30B model, six small tasks and three repetitions per arm. Fixed AnyModel produced passing artifacts in **17/18 runs**; **16/18** also exited successfully without timing out. One artifact pass timed out. This is a bounded historical compatibility result, not frontier parity or a current hosted-model ranking. The archive includes the report and both raw result files.
 
 For a new route, measure accepted tasks, time to an accepted result, incremental API cost including repairs, and reviewer effort. A cheaper token price alone is not lower cost per completed task, especially when native subscription capacity is already paid for.
 
