@@ -1,5 +1,9 @@
 # Changelog
 
+## Retirement on December 19, 2026
+
+AnyModel is retired. The website now directs visitors to [Persi](https://persi.dev/). Existing releases remain available. The hosted API continues to return HTTP 410.
+
 ## 2.0.1 — 2026-11-27
 
 - The hosted endpoint `api.anymodel.dev` is retired and answers `410 Gone`. The package itself is unchanged and runs locally with your own key or a local model; see "Hosted endpoint retired" in the README.
